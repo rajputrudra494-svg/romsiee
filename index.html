@@ -365,7 +365,7 @@ $('#sky').onclick=e=>{const s=e.target.closest('.st');if(!s||s.classList.contain
   $('#stc').textContent=++stc;if(stc===8){hit('stars');setTimeout(()=>{show(6);toast('Saare taare mil gaye! Ab poora aasman tumhara ✦',4200)},3300)}};
 function bellTap(){if(ac&&on)bell(1567.98,ac.currentTime,.08)}
 let mc=0;$('#moon').onclick=e=>{e.stopPropagation();mc++;const[x,y]=at(e.currentTarget);sparkle(x,y,14);
-  if(mc===5){hit('moon');show(5,'heart');dialog('🌙 Chaand ka secret','Rumdraa ke liye internet ki sabse pyaari insaan tum ho. Ye baat sirf tumhe aur chaand ko pata hai. Kisi ko batana mat.')}
+  if(mc===5){hit('moon');show(5,'heart');dialog('🌙 Chaand ka secret','Rumdraa ke liye internet ke sabse pyaare insaan: tum aur vo, bas. Ye baat sirf tumhe aur chaand ko pata hai. Kisi ko batana mat.')}
   else if(mc<5)toast(`Chaand thoda shy hai… ${5-mc} baar aur`,1500)};
 
 /* candles */
